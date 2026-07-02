@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/frames/
+data/features/
+data/text_embeddings/
+models/*.joblib
+models/*.pt
+models/artifacts/
+reports/figures/*.png
+reports/metrics/*.json
+reports/metrics/*.csv
